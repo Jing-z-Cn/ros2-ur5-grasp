@@ -1,0 +1,46 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Global Options:
+    Background Color: 228; 234; 238
+    Fixed Frame: base_link
+    Frame Rate: 30
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Grid
+      Enabled: true
+      Cell Size: 0.2
+      Plane Cell Count: 10
+      Color: 160; 170; 180
+    - Class: rviz_default_plugins/RobotModel
+      Name: Standard UR5
+      Enabled: true
+      Description Source: Topic
+      Description Topic:
+        Value: /robot_description
+        Durability Policy: Transient Local
+        Reliability Policy: Reliable
+      Visual Enabled: true
+      Collision Enabled: false
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Select
+    - Class: rviz_default_plugins/FocusCamera
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 2.6
+      Focal Point: {X: 0.25, Y: 0, Z: 0.4}
+      Pitch: 0.35
+      Yaw: 0.75
+      Near Clip Distance: 0.01
+Window Geometry:
+  Width: 800
+  Height: 850
+  X: 800
+  Y: 0
+  Hide Left Dock: false
+  Hide Right Dock: true

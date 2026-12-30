@@ -1,0 +1,13 @@
+# Units: radians / seconds.
+joint_names:
+  - shoulder_pan_joint
+  - shoulder_lift_joint
+  - elbow_joint
+  - wrist_1_joint
+  - wrist_2_joint
+  - wrist_3_joint
+target_positions: [0.8, -1.2, 1.5, -1.8, -1.57, 0.0]
+home_positions: [0.0, -1.57, 0.0, -1.57, 0.0, 0.0]
+duration_seconds: 6.0
+pause_seconds: 4.0
+repeat: true

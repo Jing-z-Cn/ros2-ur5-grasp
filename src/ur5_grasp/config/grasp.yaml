@@ -1,0 +1,6 @@
+# Positions in world coordinates (metres). Input is simulation ground truth, not vision.
+pick: [0.45, 0.20, 0.281]
+place: [0.45, -0.20, 0.285]
+clearance: 0.16
+motion_seconds: 3.5
+close_position: 0.025
